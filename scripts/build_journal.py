@@ -82,6 +82,9 @@ POSTS_REL = ("journal", "posts")  # published manuscripts (in the repo)
 QUEUE_ENV = "PAWSTCARD_JOURNAL_QUEUE"
 SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 REVIEWER = "iris"  # the only accepted `copy_review` value
+# Legacy exemption: posts published before the copy_review gate landed (d65abce, 2026-11-14 09:14 KST) need no stamp.
+# A post published at/after this instant (or stamped with a later published_at by hand) must carry it too.
+LEGACY_REVIEW_BEFORE = dt.datetime(2026, 11, 14, 9, 14, tzinfo=dt.timezone(dt.timedelta(hours=9)))
 STAMP_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2})([+-]\d{2}:\d{2})$")
 KST_STAMP_RE = re.compile(r"^(\d{4}-\d{2}-\d{2}T\d{2}:\d{2})\+09:00$")
 TZ = ZoneInfo("America/New_York")  # the scheduling clock: publish_at floors are Eastern Time (EDT -04:00 / EST -05:00)
@@ -522,6 +525,13 @@ def word_count(text):
     return len(CJK_RE.sub(" ", text).split()) + -(-cjk // CJK_CHARS_PER_WORD)
 
 
+def review_required(p):
+    """True when `p` needs a valid copy-review stamp: every unpublished non-draft post, and every post published after the legacy cutoff."""
+    if p["draft"]:
+        return False
+    return p["_pub"] is None or p["_pub"] >= LEGACY_REVIEW_BEFORE
+
+
 def lint(posts, now, root=None, queue_check=False, review=True):
     """SEO guide v1, pre-publish checks on every manuscript -> (errors, warnings).
     errors (stop the build/publish): placeholder text, a stamped date in the future, a local image that does not exist.
@@ -530,7 +540,7 @@ def lint(posts, now, root=None, queue_check=False, review=True):
     error only with queue_check=True (`build_journal.py --check-queue`, the pre-publish queue check); in the normal/publish path it is
     a loud "WARN:" line and publishing goes on, so the unattended publisher never silently drops a post. Published posts under WORDS_MIN only warn.
     Copy review (review=True; publish_journal.py passes False and holds such posts instead): an unpublished, non-draft manuscript without a valid
-    `copy_review: iris` + `copy_review_date: YYYY-MM-DD` is an error; posts that already have `published_at` are grandfathered.
+    `copy_review: iris` + `copy_review_date: YYYY-MM-DD` is an error; posts published before LEGACY_REVIEW_BEFORE (2026-11-14 09:14 KST) are legacy-exempt; a later `published_at` needs the stamp too.
     Other warnings (never fail): <title> > TITLE_LONG, description > DESC_LONG, duplicate <title>.
     Queued translations (p["_tr"]): a format / structure / placeholder problem warns (it is held), and is an error with queue_check."""
     errors, warnings, titles = [], [], {}
@@ -544,7 +554,7 @@ def lint(posts, now, root=None, queue_check=False, review=True):
         for field, value in (("published_at", p["_pub"]), ("updated", p["_updated"])):
             if value is not None and value > now and not p["draft"]:
                 errors.append("%s: %s %s is in the future" % (name, field, stamp_str(value)))
-        if review and unreviewed([p]):
+        if review and review_required(p) and review_problem(p):
             errors.append("%s: copy review missing — %s (add `copy_review: iris` and `copy_review_date: YYYY-MM-DD` after Iris's review)" % (name, review_problem(p)))
         img = p.get("image")
         if img and img.startswith("/") and root is not None and not (Path(root) / img.lstrip("/")).is_file():

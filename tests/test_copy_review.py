@@ -109,6 +109,17 @@ class CopyReviewLint(unittest.TestCase):
         s.post("old", "2026-10-01T07:00-04:00", copy_review=None, copy_review_date=None)  # stamped published_at, no review
         self.assertEqual(self.lint(s), [])
 
+    def test_post_published_after_the_cutoff_needs_review(self):
+        s = Site(self)
+        s.post("new", "2026-11-13T07:00-05:00", copy_review=None, copy_review_date=None)  # published_at after 2026-11-14 09:14 KST
+        posts, _ = bj.load_posts(s.root)
+        posts[0]["_pub"] = dt.datetime(2026, 11, 14, 12, 0, tzinfo=KST)
+        errs = bj.lint(posts, NOW.astimezone(dt.timezone.utc), s.root)[0]
+        self.assertEqual(len(errs), 1)
+        self.assertIn("copy review missing", errs[0])
+        posts[0]["_pub"] = dt.datetime(2026, 11, 14, 9, 13, tzinfo=KST)  # legacy
+        self.assertEqual(bj.lint(posts, NOW.astimezone(dt.timezone.utc), s.root)[0], [])
+
     def test_drafts_are_not_checked(self):
         s = Site(self)
         s.post("d", DUE, pub=None, copy_review=None, copy_review_date=None, draft="true")
