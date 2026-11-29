@@ -256,11 +256,11 @@ src="https://www.facebook.com/tr?id=1932639057434633&ev=PageView&noscript=1"/></
   }
   .pc-note .ai-tag .dot{width:7px;height:7px;border-radius:50%;background:var(--ball);animation:pulse 1.4s ease-in-out infinite}
   @keyframes pulse{0%,100%{opacity:.4}50%{opacity:1}}
-  /* the invisible ghost holds the finished text so the card never grows while typing (CLS) */
+  /* Clip the finished text visually while keeping it in the grid and accessible. */
   .typed-wrap{display:grid}
   .typed-wrap > *{grid-area:1/1}
-  .typed-ghost{visibility:hidden}
-  .typed-ghost::after{content:"▍"}
+  .typed-ghost{clip-path:inset(50%)}
+  .typed-ghost-caret::after{content:"▍"}
   #typed::after{content:"▍";color:var(--forest);animation:blink 1s steps(1) infinite}
   #typed.done::after{content:""}
   @keyframes blink{50%{opacity:0}}
@@ -475,8 +475,8 @@ src="https://www.facebook.com/tr?id=1932639057434633&ev=PageView&noscript=1"/></
         <div class="pc-note">
           <span class="ai-tag"><span class="dot"></span>Pawstcard is writing…</span>
           <div class="typed-wrap">
-            <div id="typed" aria-live="polite"></div>
-            <div class="typed-ghost" id="typed-ghost" aria-hidden="true">Bella crushed her afternoon walk today! 🐾 We did two laps around the park and she made a very dignified new friend (a golden named Max). Two successful potty breaks, dinner finished to the last kibble, and she's now snoozing in her favorite sunny spot. See you tomorrow, sweet girl!</div>
+            <div id="typed" aria-hidden="true"></div>
+            <div class="typed-ghost" id="typed-ghost">Bella crushed her afternoon walk today! 🐾 We did two laps around the park and she made a very dignified new friend (a golden named Max). Two successful potty breaks, dinner finished to the last kibble, and she's now snoozing in her favorite sunny spot. See you tomorrow, sweet girl!<span class="typed-ghost-caret" aria-hidden="true"></span></div>
           </div>
         </div>
         <div class="pc-stats">

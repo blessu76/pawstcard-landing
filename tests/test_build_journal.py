@@ -1144,8 +1144,18 @@ class SeoBasics(unittest.TestCase):
 
     def test_landing_reserves_the_typed_text_height_and_defers_third_parties(self):
         landing = (REPO / "index.html").read_text(encoding="utf-8")
-        self.assertIn('id="typed-ghost"', landing)
+        typed_example = landing.split('<div class="pc-note">', 1)[1].split('<div class="pc-stats">', 1)[0]
+        self.assertNotIn("aria-live", typed_example)
+        self.assertIn('<div id="typed" aria-hidden="true"></div>', typed_example)
+        example_text = (
+            "Bella crushed her afternoon walk today! 🐾 We did two laps around the park and she made a very "
+            "dignified new friend (a golden named Max). Two successful potty breaks, dinner finished to the "
+            "last kibble, and she's now snoozing in her favorite sunny spot. See you tomorrow, sweet girl!"
+        )
+        self.assertEqual(typed_example.count(example_text), 1)
+        self.assertIn(f'<div class="typed-ghost" id="typed-ghost">{example_text}', typed_example)
         self.assertIn("document.getElementById('typed-ghost')", landing)
+        self.assertIn('id="ea-survey" aria-live="polite"', landing)
         # no render-blocking stylesheet, no eager third-party <script src>
         self.assertNotIn('rel="stylesheet">\n<style>', landing)
         self.assertNotRegex(landing, r'<script[^>]+src="https://www\.googletagmanager\.com')
