@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notas prácticas para cuidadores de mascotas y paseadores de perros independientes: actualizaciones para clientes, informes de visita y cómo llevar un negocio de cuidado de mascotas en solitario.</description>
     <language>es</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:45:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:21:00 +0900</lastBuildDate>
+    <item>
+      <title>¿Cada cuánto dar noticias sobre la mascota?</title>
+      <link>https://pawstcard.ipe.rest/journal/es/how-often-should-pet-sitters-update-clients/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/es/how-often-should-pet-sitters-update-clients/</guid>
+      <pubDate>Sun, 29 Nov 2026 14:21:00 +0900</pubDate>
+      <description>Acuerda la frecuencia de los mensajes de cuidado de mascotas, el canal y cuándo avisar al cliente antes del próximo mensaje previsto.</description>
+    </item>
     <item>
       <title>Qué revisar en casa al terminar el cuidado</title>
       <link>https://pawstcard.ipe.rest/journal/es/pet-sitter-end-of-visit-home-checklist/</link>

@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/tr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Bağımsız evcil hayvan bakıcıları ve köpek gezdiriciler için pratik notlar: müşteri güncellemeleri, ziyaret rapor kartları ve tek kişilik bir evcil hayvan bakım işini yürütmek.</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 28 Nov 2026 16:45:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 14:21:00 +0900</lastBuildDate>
+    <item>
+      <title>Evcil Hayvan Bakıcısı Ne Sıklıkta Haber Vermeli?</title>
+      <link>https://pawstcard.ipe.rest/journal/tr/how-often-should-pet-sitters-update-clients/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/tr/how-often-should-pet-sitters-update-clients/</guid>
+      <pubDate>Sun, 29 Nov 2026 14:21:00 +0900</pubDate>
+      <description>Rutin bakım haberlerinin zamanını, kanalını ve bir sonraki mesajdan önce hangi durumda müşteriye ulaşacağınızı belirleyin.</description>
+    </item>
     <item>
       <title>Evcil Hayvan Bakım Ziyareti Sonunda Ev Kontrolü</title>
       <link>https://pawstcard.ipe.rest/journal/tr/pet-sitter-end-of-visit-home-checklist/</link>
