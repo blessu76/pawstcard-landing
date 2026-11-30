@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notas prácticas para cuidadores de mascotas y paseadores de perros independientes: actualizaciones para clientes, informes de visita y cómo llevar un negocio de cuidado de mascotas en solitario.</description>
     <language>es</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:21:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:07:00 +0900</lastBuildDate>
+    <item>
+      <title>Cómo elegir una foto de una visita de mascotas</title>
+      <link>https://pawstcard.ipe.rest/journal/es/how-to-choose-the-best-photo-from-a-pet-sitting-visit/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/es/how-to-choose-the-best-photo-from-a-pet-sitting-visit/</guid>
+      <pubDate>Mon, 30 Nov 2026 13:07:00 +0900</pubDate>
+      <description>Elige una foto clara y útil para acompañar el informe de la visita, y revisa el fondo y los permisos del cliente antes de enviarla.</description>
+    </item>
     <item>
       <title>¿Cada cuánto dar noticias sobre la mascota?</title>
       <link>https://pawstcard.ipe.rest/journal/es/how-often-should-pet-sitters-update-clients/</link>

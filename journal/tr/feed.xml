@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/tr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Bağımsız evcil hayvan bakıcıları ve köpek gezdiriciler için pratik notlar: müşteri güncellemeleri, ziyaret rapor kartları ve tek kişilik bir evcil hayvan bakım işini yürütmek.</description>
     <language>tr</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:21:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:07:00 +0900</lastBuildDate>
+    <item>
+      <title>Bakım Ziyaretinden Bir Fotoğraf Nasıl Seçilir?</title>
+      <link>https://pawstcard.ipe.rest/journal/tr/how-to-choose-the-best-photo-from-a-pet-sitting-visit/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/tr/how-to-choose-the-best-photo-from-a-pet-sitting-visit/</guid>
+      <pubDate>Mon, 30 Nov 2026 13:07:00 +0900</pubDate>
+      <description>Ziyaret raporuna uygun, net bir fotoğraf seçin ve göndermeden önce arka planı ve müşterinin paylaşım tercihlerini kontrol edin.</description>
+    </item>
     <item>
       <title>Evcil Hayvan Bakıcısı Ne Sıklıkta Haber Vermeli?</title>
       <link>https://pawstcard.ipe.rest/journal/tr/how-often-should-pet-sitters-update-clients/</link>

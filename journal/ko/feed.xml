@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 29 Nov 2026 14:21:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 13:07:00 +0900</lastBuildDate>
+    <item>
+      <title>펫시팅 방문 사진은 어떻게 고르나요?</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/how-to-choose-the-best-photo-from-a-pet-sitting-visit/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/how-to-choose-the-best-photo-from-a-pet-sitting-visit/</guid>
+      <pubDate>Mon, 30 Nov 2026 13:07:00 +0900</pubDate>
+      <description>방문 보고에 어울리는 선명한 사진 한 장을 고른 뒤, 보내기 전에 배경과 보호자의 사진 공유 요청을 확인하세요.</description>
+    </item>
     <item>
       <title>펫시터는 보호자에게 얼마나 자주 소식을 전하나요?</title>
       <link>https://pawstcard.ipe.rest/journal/ko/how-often-should-pet-sitters-update-clients/</link>
