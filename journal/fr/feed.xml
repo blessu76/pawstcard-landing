@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes pratiques pour les pet-sitters et promeneurs de chiens indépendants : nouvelles aux clients, comptes rendus de visite et gestion d&#x27;une activité de garde d&#x27;animaux en solo.</description>
     <language>fr</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:02:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <item>
+      <title>Combien de temps garder les notes de garde d’animaux ?</title>
+      <link>https://pawstcard.ipe.rest/journal/fr/how-long-should-pet-sitters-keep-visit-records/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/fr/how-long-should-pet-sitters-keep-visit-records/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:03:00 +0900</pubDate>
+      <description>Classez les dossiers par usage, demandez quelles règles de conservation s’appliquent et décidez où ranger chaque catégorie.</description>
+    </item>
     <item>
       <title>Des comptes rendus de garde chaleureux, sans copier-coller</title>
       <link>https://pawstcard.ipe.rest/journal/fr/how-to-keep-pet-sitting-updates-warm-without-copy-paste/</link>

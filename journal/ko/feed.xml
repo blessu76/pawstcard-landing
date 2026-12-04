@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:02:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <item>
+      <title>펫시터는 방문 기록을 얼마나 오래 보관해야 할까요?</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/how-long-should-pet-sitters-keep-visit-records/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/how-long-should-pet-sitters-keep-visit-records/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:03:00 +0900</pubDate>
+      <description>펫시팅 기록을 용도별로 나누고, 적용되는 보관 기준과 각 기록을 어디에 둘지 확인하세요.</description>
+    </item>
     <item>
       <title>복사한 문장 없이 따뜻한 펫시팅 소식 쓰기</title>
       <link>https://pawstcard.ipe.rest/journal/ko/how-to-keep-pet-sitting-updates-warm-without-copy-paste/</link>

@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/id/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Catatan praktis untuk pet sitter dan dog walker mandiri: kabar untuk klien, kartu laporan kunjungan, dan mengelola bisnis perawatan hewan sendirian.</description>
     <language>id</language>
-    <lastBuildDate>Thu, 03 Dec 2026 12:02:00 +0900</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <item>
+      <title>Berapa Lama Catatan Kunjungan Perlu Disimpan?</title>
+      <link>https://pawstcard.ipe.rest/journal/id/how-long-should-pet-sitters-keep-visit-records/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/id/how-long-should-pet-sitters-keep-visit-records/</guid>
+      <pubDate>Fri, 04 Dec 2026 13:03:00 +0900</pubDate>
+      <description>Kelompokkan catatan menurut tujuannya, tanyakan aturan penyimpanan yang berlaku, lalu tentukan tempat penyimpanan tiap jenis catatan.</description>
+    </item>
     <item>
       <title>Menulis Kabar Kunjungan yang Hangat Tanpa Salin Tempel</title>
       <link>https://pawstcard.ipe.rest/journal/id/how-to-keep-pet-sitting-updates-warm-without-copy-paste/</link>
