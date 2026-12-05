@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <description>個人で活動するペットシッターやドッグウォーカーのための実践ノート：飼い主への報告、訪問レポートカード、ひとりでのペットケア運営。</description>
     <language>ja</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <item>
+      <title>ペットシッターの訪問引き継ぎ</title>
+      <link>https://pawstcard.ipe.rest/journal/ja/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ja/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:00 +0900</pubDate>
+      <description>終えたケアと次の担当を短く記録し、次のシッターに受け取りを確認してもらいます。</description>
+    </item>
     <item>
       <title>ペットシッターの訪問記録はいつまで残す？</title>
       <link>https://pawstcard.ipe.rest/journal/ja/how-long-should-pet-sitters-keep-visit-records/</link>

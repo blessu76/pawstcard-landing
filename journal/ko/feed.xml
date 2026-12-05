@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <item>
+      <title>펫시팅 방문을 다음 시터에게 인계하는 법</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:00 +0900</pubDate>
+      <description>완료한 돌봄, 다음 할 일을 맡을 사람, 인계 메모 수신 여부를 확인하세요.</description>
+    </item>
     <item>
       <title>펫시터는 방문 기록을 얼마나 오래 보관해야 할까요?</title>
       <link>https://pawstcard.ipe.rest/journal/ko/how-long-should-pet-sitters-keep-visit-records/</link>

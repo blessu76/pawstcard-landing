@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/pt-BR/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notas práticas para pet sitters e dog walkers autônomos: atualizações para tutores, relatórios de visita e como tocar um negócio de cuidados com pets sozinho.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <item>
+      <title>Como passar uma visita a outro pet sitter</title>
+      <link>https://pawstcard.ipe.rest/journal/pt-BR/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/pt-BR/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:00 +0900</pubDate>
+      <description>Registre o que foi feito, quem vai assumir o que falta e se o próximo pet sitter recebeu o recado.</description>
+    </item>
     <item>
       <title>Por quanto tempo guardar os registros de visitas aos pets?</title>
       <link>https://pawstcard.ipe.rest/journal/pt-BR/how-long-should-pet-sitters-keep-visit-records/</link>

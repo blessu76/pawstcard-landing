@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/th/feed.xml" rel="self" type="application/rss+xml"/>
     <description>ข้อมูลที่นำไปใช้ได้จริงสำหรับเพ็ตซิตเตอร์และคนจูงสุนัขอิสระ: การอัปเดตให้ลูกค้า การ์ดรายงานการเข้าดูแล และการทำธุรกิจดูแลสัตว์เลี้ยงด้วยตัวคนเดียว</description>
     <language>th</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <item>
+      <title>วิธีส่งต่องานระหว่างผู้ดูแลสัตว์เลี้ยง</title>
+      <link>https://pawstcard.ipe.rest/journal/th/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/th/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:00 +0900</pubDate>
+      <description>จดสิ่งที่ทำแล้ว ระบุว่าใครรับงานที่เหลือ และขอให้ผู้ดูแลคนถัดไปยืนยันว่าได้รับบันทึก</description>
+    </item>
     <item>
       <title>ควรเก็บบันทึกการเยี่ยมสัตว์เลี้ยงนานเท่าไร?</title>
       <link>https://pawstcard.ipe.rest/journal/th/how-long-should-pet-sitters-keep-visit-records/</link>

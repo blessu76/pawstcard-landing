@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/vi/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ghi chú thực tế cho người trông thú cưng và người dắt chó độc lập: cập nhật cho khách, thẻ báo cáo mỗi lần chăm sóc và cách vận hành công việc chăm sóc thú cưng một mình.</description>
     <language>vi</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <item>
+      <title>Cách bàn giao một buổi chăm thú cưng</title>
+      <link>https://pawstcard.ipe.rest/journal/vi/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/vi/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:00 +0900</pubDate>
+      <description>Ghi những việc đã xong, ai nhận việc còn lại và xác nhận người chăm tiếp theo đã nhận ghi chú.</description>
+    </item>
     <item>
       <title>Nên giữ hồ sơ các buổi chăm thú cưng bao lâu?</title>
       <link>https://pawstcard.ipe.rest/journal/vi/how-long-should-pet-sitters-keep-visit-records/</link>

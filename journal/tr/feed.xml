@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/tr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Bağımsız evcil hayvan bakıcıları ve köpek gezdiriciler için pratik notlar: müşteri güncellemeleri, ziyaret rapor kartları ve tek kişilik bir evcil hayvan bakım işini yürütmek.</description>
     <language>tr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 13:03:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <item>
+      <title>Bakım ziyareti nasıl devredilir?</title>
+      <link>https://pawstcard.ipe.rest/journal/tr/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/tr/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</guid>
+      <pubDate>Sat, 05 Dec 2026 14:07:00 +0900</pubDate>
+      <description>Tamamlanan işleri ve kalan görevleri kimin üstleneceğini yazın, ardından sıradaki bakıcının notu aldığını doğrulayın.</description>
+    </item>
     <item>
       <title>Evcil Hayvan Bakım Kayıtları Ne Kadar Tutulmalı?</title>
       <link>https://pawstcard.ipe.rest/journal/tr/how-long-should-pet-sitters-keep-visit-records/</link>
