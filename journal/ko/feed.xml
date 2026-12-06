@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>바뀐 펫시팅 지침을 확인하는 법</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/how-to-confirm-changed-pet-sitting-instructions/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/how-to-confirm-changed-pet-sitting-instructions/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:25:00 +0900</pubDate>
+      <description>바뀐 내용을 되짚고 적용할 방문을 확인한 뒤 다음에 읽을 돌봄 지침에 반영하세요.</description>
+    </item>
     <item>
       <title>펫시팅 방문을 다음 시터에게 인계하는 법</title>
       <link>https://pawstcard.ipe.rest/journal/ko/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>

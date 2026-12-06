@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes pratiques pour les pet-sitters et promeneurs de chiens indépendants : nouvelles aux clients, comptes rendus de visite et gestion d&#x27;une activité de garde d&#x27;animaux en solo.</description>
     <language>fr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>Comment confirmer une nouvelle consigne</title>
+      <link>https://pawstcard.ipe.rest/journal/fr/how-to-confirm-changed-pet-sitting-instructions/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/fr/how-to-confirm-changed-pet-sitting-instructions/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:25:00 +0900</pubDate>
+      <description>Reformulez le changement, confirmez les visites concernées et mettez à jour les consignes que vous consulterez la prochaine fois.</description>
+    </item>
     <item>
       <title>Comment passer le relais entre pet sitters</title>
       <link>https://pawstcard.ipe.rest/journal/fr/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>

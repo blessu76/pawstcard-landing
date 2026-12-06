@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/tr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Bağımsız evcil hayvan bakıcıları ve köpek gezdiriciler için pratik notlar: müşteri güncellemeleri, ziyaret rapor kartları ve tek kişilik bir evcil hayvan bakım işini yürütmek.</description>
     <language>tr</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>Değişen bakım talimatları nasıl doğrulanır?</title>
+      <link>https://pawstcard.ipe.rest/journal/tr/how-to-confirm-changed-pet-sitting-instructions/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/tr/how-to-confirm-changed-pet-sitting-instructions/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:25:00 +0900</pubDate>
+      <description>Değişikliği tekrarlayın, hangi ziyaretlerde geçerli olduğunu doğrulayın ve bir sonraki ziyarette okuyacağınız talimatları güncelleyin.</description>
+    </item>
     <item>
       <title>Bakım ziyareti nasıl devredilir?</title>
       <link>https://pawstcard.ipe.rest/journal/tr/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>

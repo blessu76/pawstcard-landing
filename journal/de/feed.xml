@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/de/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Praktische Tipps für selbstständige Tiersitter und Hundeausführer: Updates für Kunden, Besuchsberichte und der Alltag eines Ein-Personen-Tierbetreuungsbetriebs.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>So bestätigst du neue Betreuungsanweisungen</title>
+      <link>https://pawstcard.ipe.rest/journal/de/how-to-confirm-changed-pet-sitting-instructions/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/de/how-to-confirm-changed-pet-sitting-instructions/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:25:00 +0900</pubDate>
+      <description>Wiederhole die Änderung, kläre, welche Besuche sie betrifft, und aktualisiere die Anweisungen, die du beim nächsten Besuch liest.</description>
+    </item>
     <item>
       <title>So übergibst du einen Tierbetreuungsbesuch</title>
       <link>https://pawstcard.ipe.rest/journal/de/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>

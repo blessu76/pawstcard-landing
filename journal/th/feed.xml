@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/th/feed.xml" rel="self" type="application/rss+xml"/>
     <description>ข้อมูลที่นำไปใช้ได้จริงสำหรับเพ็ตซิตเตอร์และคนจูงสุนัขอิสระ: การอัปเดตให้ลูกค้า การ์ดรายงานการเข้าดูแล และการทำธุรกิจดูแลสัตว์เลี้ยงด้วยตัวคนเดียว</description>
     <language>th</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>วิธียืนยันคำแนะนำดูแลสัตว์เลี้ยงที่เปลี่ยนไป</title>
+      <link>https://pawstcard.ipe.rest/journal/th/how-to-confirm-changed-pet-sitting-instructions/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/th/how-to-confirm-changed-pet-sitting-instructions/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:25:00 +0900</pubDate>
+      <description>ทวนสิ่งที่เปลี่ยน ยืนยันว่าใช้กับรอบไหน และอัปเดตคำแนะนำในที่ที่จะเปิดดูก่อนดูแลรอบถัดไป</description>
+    </item>
     <item>
       <title>วิธีส่งต่องานระหว่างผู้ดูแลสัตว์เลี้ยง</title>
       <link>https://pawstcard.ipe.rest/journal/th/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>

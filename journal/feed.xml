@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Practical notes for independent pet sitters and dog walkers: client updates, visit report cards, and running a solo pet-care business.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 14:07:00 +0900</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <item>
+      <title>How to Confirm Changed Pet Sitting Instructions</title>
+      <link>https://pawstcard.ipe.rest/journal/en/how-to-confirm-changed-pet-sitting-instructions/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/en/how-to-confirm-changed-pet-sitting-instructions/</guid>
+      <pubDate>Sun, 06 Dec 2026 16:25:00 +0900</pubDate>
+      <description>Repeat the change, confirm which visits it applies to, and update the care instructions where you will look for them next.</description>
+    </item>
     <item>
       <title>How to Hand Off a Pet Sitting Visit</title>
       <link>https://pawstcard.ipe.rest/journal/en/how-to-hand-off-between-pet-sitters-on-a-shared-booking/</link>
