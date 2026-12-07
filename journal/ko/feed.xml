@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <item>
+      <title>펫시팅 중 돌봄용품이 부족할 때 알리는 법</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/how-to-flag-low-supplies-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/how-to-flag-low-supplies-during-pet-sitting/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:41:00 +0900</pubDate>
+      <description>부족해지는 물품과 확인한 곳, 답이 필요한 시각을 알려 다음 방문을 준비하세요.</description>
+    </item>
     <item>
       <title>바뀐 펫시팅 지침을 확인하는 법</title>
       <link>https://pawstcard.ipe.rest/journal/ko/how-to-confirm-changed-pet-sitting-instructions/</link>

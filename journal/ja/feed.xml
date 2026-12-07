@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <description>個人で活動するペットシッターやドッグウォーカーのための実践ノート：飼い主への報告、訪問レポートカード、ひとりでのペットケア運営。</description>
     <language>ja</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <item>
+      <title>ペットケア用品が残り少ないときの伝え方</title>
+      <link>https://pawstcard.ipe.rest/journal/ja/how-to-flag-low-supplies-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ja/how-to-flag-low-supplies-during-pet-sitting/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:41:00 +0900</pubDate>
+      <description>不足しそうな用品と確認した場所、返事が必要な時刻を伝え、次の訪問に備えます。</description>
+    </item>
     <item>
       <title>変更されたペットケアの指示を確認する方法</title>
       <link>https://pawstcard.ipe.rest/journal/ja/how-to-confirm-changed-pet-sitting-instructions/</link>

@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/de/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Praktische Tipps für selbstständige Tiersitter und Hundeausführer: Updates für Kunden, Besuchsberichte und der Alltag eines Ein-Personen-Tierbetreuungsbetriebs.</description>
     <language>de</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <item>
+      <title>So meldest du knappe Tierpflegevorräte</title>
+      <link>https://pawstcard.ipe.rest/journal/de/how-to-flag-low-supplies-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/de/how-to-flag-low-supplies-during-pet-sitting/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:41:00 +0900</pubDate>
+      <description>Sag der Kundschaft, was knapp wird, wo du nachgesehen hast und bis wann du für den nächsten Besuch eine Antwort brauchst.</description>
+    </item>
     <item>
       <title>So bestätigst du neue Betreuungsanweisungen</title>
       <link>https://pawstcard.ipe.rest/journal/de/how-to-confirm-changed-pet-sitting-instructions/</link>

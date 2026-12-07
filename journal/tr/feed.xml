@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/tr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Bağımsız evcil hayvan bakıcıları ve köpek gezdiriciler için pratik notlar: müşteri güncellemeleri, ziyaret rapor kartları ve tek kişilik bir evcil hayvan bakım işini yürütmek.</description>
     <language>tr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <item>
+      <title>Azalan bakım malzemeleri nasıl bildirilir?</title>
+      <link>https://pawstcard.ipe.rest/journal/tr/how-to-flag-low-supplies-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/tr/how-to-flag-low-supplies-during-pet-sitting/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:41:00 +0900</pubDate>
+      <description>Neyin azaldığını, nerelere baktığınızı ve sonraki ziyaret için ne zamana kadar yanıt gerektiğini müşteriye söyleyin.</description>
+    </item>
     <item>
       <title>Değişen bakım talimatları nasıl doğrulanır?</title>
       <link>https://pawstcard.ipe.rest/journal/tr/how-to-confirm-changed-pet-sitting-instructions/</link>

@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes pratiques pour les pet-sitters et promeneurs de chiens indépendants : nouvelles aux clients, comptes rendus de visite et gestion d&#x27;une activité de garde d&#x27;animaux en solo.</description>
     <language>fr</language>
-    <lastBuildDate>Sun, 06 Dec 2026 16:25:00 +0900</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <item>
+      <title>Comment signaler qu’une fourniture s’épuise</title>
+      <link>https://pawstcard.ipe.rest/journal/fr/how-to-flag-low-supplies-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/fr/how-to-flag-low-supplies-during-pet-sitting/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:41:00 +0900</pubDate>
+      <description>Dites au client ce qui s’épuise, ce que vous avez vérifié et quand vous avez besoin d’une réponse pour préparer la prochaine visite.</description>
+    </item>
     <item>
       <title>Comment confirmer une nouvelle consigne</title>
       <link>https://pawstcard.ipe.rest/journal/fr/how-to-confirm-changed-pet-sitting-instructions/</link>
