@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/th/feed.xml" rel="self" type="application/rss+xml"/>
     <description>ข้อมูลที่นำไปใช้ได้จริงสำหรับเพ็ตซิตเตอร์และคนจูงสุนัขอิสระ: การอัปเดตให้ลูกค้า การ์ดรายงานการเข้าดูแล และการทำธุรกิจดูแลสัตว์เลี้ยงด้วยตัวคนเดียว</description>
     <language>th</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <item>
+      <title>วิธีแก้ไขรายงานดูแลสัตว์เลี้ยงที่ส่งแล้ว</title>
+      <link>https://pawstcard.ipe.rest/journal/th/how-to-correct-a-pet-sitting-report-after-sending/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/th/how-to-correct-a-pet-sitting-report-after-sending/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:31:00 +0900</pubDate>
+      <description>แก้เฉพาะรายละเอียดที่ผิด บอกลูกค้าว่าตรวจสอบอะไรแล้ว และเก็บข้อความแก้ไขไว้กับบันทึกเดิม</description>
+    </item>
     <item>
       <title>วิธีแจ้งลูกค้าเมื่อของใช้สัตว์เลี้ยงใกล้หมด</title>
       <link>https://pawstcard.ipe.rest/journal/th/how-to-flag-low-supplies-during-pet-sitting/</link>

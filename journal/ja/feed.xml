@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <description>個人で活動するペットシッターやドッグウォーカーのための実践ノート：飼い主への報告、訪問レポートカード、ひとりでのペットケア運営。</description>
     <language>ja</language>
-    <lastBuildDate>Mon, 07 Dec 2026 13:41:00 +0900</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <item>
+      <title>送信済みのペット訪問報告を訂正する方法</title>
+      <link>https://pawstcard.ipe.rest/journal/ja/how-to-correct-a-pet-sitting-report-after-sending/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ja/how-to-correct-a-pet-sitting-report-after-sending/</guid>
+      <pubDate>Tue, 08 Dec 2026 14:31:00 +0900</pubDate>
+      <description>誤った箇所を示し、確認した内容を伝え、元の訪問記録と一緒に訂正を残します。</description>
+    </item>
     <item>
       <title>ペットケア用品が残り少ないときの伝え方</title>
       <link>https://pawstcard.ipe.rest/journal/ja/how-to-flag-low-supplies-during-pet-sitting/</link>
