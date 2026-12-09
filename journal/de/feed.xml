@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/de/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Praktische Tipps für selbstständige Tiersitter und Hundeausführer: Updates für Kunden, Besuchsberichte und der Alltag eines Ein-Personen-Tierbetreuungsbetriebs.</description>
     <language>de</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Wenn eine Besuchsmeldung nicht rausgeht</title>
+      <link>https://pawstcard.ipe.rest/journal/de/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/de/what-to-do-when-a-pet-sitting-update-fails-to-send/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:27:00 +0900</pubDate>
+      <description>Prüfe den ersten Versand, nutze bei Bedarf den vereinbarten Ersatzkanal und halte fest, was du geschickt hast.</description>
+    </item>
     <item>
       <title>So korrigierst du einen gesendeten Bericht</title>
       <link>https://pawstcard.ipe.rest/journal/de/how-to-correct-a-pet-sitting-report-after-sending/</link>

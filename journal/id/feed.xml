@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/id/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Catatan praktis untuk pet sitter dan dog walker mandiri: kabar untuk klien, kartu laporan kunjungan, dan mengelola bisnis perawatan hewan sendirian.</description>
     <language>id</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Saat kabar kunjungan gagal terkirim</title>
+      <link>https://pawstcard.ipe.rest/journal/id/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/id/what-to-do-when-a-pet-sitting-update-fails-to-send/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:27:00 +0900</pubDate>
+      <description>Periksa status pesan pertama, gunakan saluran cadangan yang disepakati jika perlu, dan simpan catatannya.</description>
+    </item>
     <item>
       <title>Cara mengoreksi laporan yang sudah dikirim</title>
       <link>https://pawstcard.ipe.rest/journal/id/how-to-correct-a-pet-sitting-report-after-sending/</link>

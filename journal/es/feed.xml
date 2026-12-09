@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notas prácticas para cuidadores de mascotas y paseadores de perros independientes: actualizaciones para clientes, informes de visita y cómo llevar un negocio de cuidado de mascotas en solitario.</description>
     <language>es</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Qué hacer si no se envía un aviso de visita</title>
+      <link>https://pawstcard.ipe.rest/journal/es/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/es/what-to-do-when-a-pet-sitting-update-fails-to-send/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:27:00 +0900</pubDate>
+      <description>Si falla el envío, comprueba qué llegó, usa el canal alternativo acordado y deja constancia.</description>
+    </item>
     <item>
       <title>Cómo corregir un informe de visita enviado</title>
       <link>https://pawstcard.ipe.rest/journal/es/how-to-correct-a-pet-sitting-report-after-sending/</link>

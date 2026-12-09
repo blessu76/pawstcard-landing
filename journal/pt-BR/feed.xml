@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/pt-BR/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notas práticas para pet sitters e dog walkers autônomos: atualizações para tutores, relatórios de visita e como tocar um negócio de cuidados com pets sozinho.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Quando a atualização da visita não é enviada</title>
+      <link>https://pawstcard.ipe.rest/journal/pt-BR/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/pt-BR/what-to-do-when-a-pet-sitting-update-fails-to-send/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:27:00 +0900</pubDate>
+      <description>Confira o status, use o canal alternativo combinado se necessário e registre o que enviou.</description>
+    </item>
     <item>
       <title>Como corrigir um relatório já enviado</title>
       <link>https://pawstcard.ipe.rest/journal/pt-BR/how-to-correct-a-pet-sitting-report-after-sending/</link>

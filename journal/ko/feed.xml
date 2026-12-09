@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <item>
+      <title>펫시팅 소식이 전송되지 않았을 때</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/what-to-do-when-a-pet-sitting-update-fails-to-send/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:27:00 +0900</pubDate>
+      <description>원래 메시지의 상태를 확인하고, 합의한 대체 연락 방법을 사용한 뒤 전송 내역을 남기세요.</description>
+    </item>
     <item>
       <title>이미 보낸 펫시팅 리포트 고치는 법</title>
       <link>https://pawstcard.ipe.rest/journal/ko/how-to-correct-a-pet-sitting-report-after-sending/</link>

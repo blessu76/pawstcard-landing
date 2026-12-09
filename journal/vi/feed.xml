@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/vi/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Ghi chú thực tế cho người trông thú cưng và người dắt chó độc lập: cập nhật cho khách, thẻ báo cáo mỗi lần chăm sóc và cách vận hành công việc chăm sóc thú cưng một mình.</description>
     <language>vi</language>
-    <lastBuildDate>Tue, 08 Dec 2026 14:31:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Khi tin cập nhật buổi chăm gửi không thành công</title>
+      <link>https://pawstcard.ipe.rest/journal/vi/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/vi/what-to-do-when-a-pet-sitting-update-fails-to-send/</guid>
+      <pubDate>Wed, 09 Dec 2026 15:27:00 +0900</pubDate>
+      <description>Kiểm tra trạng thái gửi, dùng kênh dự phòng đã thống nhất nếu cần, rồi ghi lại những gì đã gửi.</description>
+    </item>
     <item>
       <title>Cách sửa báo cáo chăm thú cưng đã gửi</title>
       <link>https://pawstcard.ipe.rest/journal/vi/how-to-correct-a-pet-sitting-report-after-sending/</link>
