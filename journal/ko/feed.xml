@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ko/feed.xml" rel="self" type="application/rss+xml"/>
     <description>독립 펫시터와 도그워커를 위한 실용 노트: 보호자 업데이트, 방문 리포트 카드, 1인 펫케어 사업 운영.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:27:00 +0900</lastBuildDate>
+    <item>
+      <title>펫시팅 중 예정된 방문에 대비하는 법</title>
+      <link>https://pawstcard.ipe.rest/journal/ko/how-to-plan-for-scheduled-visitors-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ko/how-to-plan-for-scheduled-visitors-during-pet-sitting/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:27:00 +0900</pubDate>
+      <description>펫시팅 시간과 손님이나 작업자의 방문이 겹칠 때 누가 올지, 시터가 맡을 일과 변경 사항을 알리는 방법을 합의하세요.</description>
+    </item>
     <item>
       <title>펫시팅 소식이 전송되지 않았을 때</title>
       <link>https://pawstcard.ipe.rest/journal/ko/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>

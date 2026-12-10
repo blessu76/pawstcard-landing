@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/zh-Hant/feed.xml" rel="self" type="application/rss+xml"/>
     <description>給獨立寵物保母與遛狗員的實用筆記：飼主進度回報、訪視報告卡，以及一人經營寵物照護事業。</description>
     <language>zh-Hant</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:27:00 +0900</lastBuildDate>
+    <item>
+      <title>寵物照護遇上預約訪客時怎麼辦</title>
+      <link>https://pawstcard.ipe.rest/journal/zh-Hant/how-to-plan-for-scheduled-visitors-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/zh-Hant/how-to-plan-for-scheduled-visitors-during-pet-sitting/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:27:00 +0900</pubDate>
+      <description>清潔或維修人員的到訪與寵物照護時間重疊時，先確認誰會來、保姆負責什麼，以及有變動時怎麼回報。</description>
+    </item>
     <item>
       <title>寵物到訪回報傳不出去時怎麼辦</title>
       <link>https://pawstcard.ipe.rest/journal/zh-Hant/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>

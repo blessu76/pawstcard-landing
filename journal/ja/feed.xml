@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/ja/feed.xml" rel="self" type="application/rss+xml"/>
     <description>個人で活動するペットシッターやドッグウォーカーのための実践ノート：飼い主への報告、訪問レポートカード、ひとりでのペットケア運営。</description>
     <language>ja</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:27:00 +0900</lastBuildDate>
+    <item>
+      <title>ペットシッティング中に来客予定があるとき</title>
+      <link>https://pawstcard.ipe.rest/journal/ja/how-to-plan-for-scheduled-visitors-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/ja/how-to-plan-for-scheduled-visitors-during-pet-sitting/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:27:00 +0900</pubDate>
+      <description>清掃や修理などの来訪がペットのお世話と重なるときに、来る人の役割、シッターの担当、変更時の連絡を確認する方法です。</description>
+    </item>
     <item>
       <title>ペットの訪問報告が送れなかったとき</title>
       <link>https://pawstcard.ipe.rest/journal/ja/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>

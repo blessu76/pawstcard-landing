@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/fr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notes pratiques pour les pet-sitters et promeneurs de chiens indépendants : nouvelles aux clients, comptes rendus de visite et gestion d&#x27;une activité de garde d&#x27;animaux en solo.</description>
     <language>fr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Visite prévue pendant une garde d’animal</title>
+      <link>https://pawstcard.ipe.rest/journal/fr/how-to-plan-for-scheduled-visitors-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/fr/how-to-plan-for-scheduled-visitors-during-pet-sitting/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:27:00 +0900</pubDate>
+      <description>Convenez avec le client de la personne attendue, du rôle du pet sitter et de la marche à suivre si la visite prévue change.</description>
+    </item>
     <item>
       <title>Quand un message de visite ne part pas</title>
       <link>https://pawstcard.ipe.rest/journal/fr/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>

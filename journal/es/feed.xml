@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/es/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Notas prácticas para cuidadores de mascotas y paseadores de perros independientes: actualizaciones para clientes, informes de visita y cómo llevar un negocio de cuidado de mascotas en solitario.</description>
     <language>es</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Visitas previstas al cuidar mascotas</title>
+      <link>https://pawstcard.ipe.rest/journal/es/how-to-plan-for-scheduled-visitors-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/es/how-to-plan-for-scheduled-visitors-during-pet-sitting/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:27:00 +0900</pubDate>
+      <description>Acuerda quién vendrá, qué debe hacer el cuidador y cómo avisar de cambios si una visita o un servicio coincide con el cuidado de la mascota.</description>
+    </item>
     <item>
       <title>Qué hacer si no se envía un aviso de visita</title>
       <link>https://pawstcard.ipe.rest/journal/es/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>

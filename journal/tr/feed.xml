@@ -6,7 +6,14 @@
     <atom:link href="https://pawstcard.ipe.rest/journal/tr/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Bağımsız evcil hayvan bakıcıları ve köpek gezdiriciler için pratik notlar: müşteri güncellemeleri, ziyaret rapor kartları ve tek kişilik bir evcil hayvan bakım işini yürütmek.</description>
     <language>tr</language>
-    <lastBuildDate>Wed, 09 Dec 2026 15:27:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:27:00 +0900</lastBuildDate>
+    <item>
+      <title>Evcil Hayvan Bakımında Planlı Ziyaretler</title>
+      <link>https://pawstcard.ipe.rest/journal/tr/how-to-plan-for-scheduled-visitors-during-pet-sitting/</link>
+      <guid isPermaLink="true">https://pawstcard.ipe.rest/journal/tr/how-to-plan-for-scheduled-visitors-during-pet-sitting/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:27:00 +0900</pubDate>
+      <description>Bakım saati bir ziyaretçi veya servis randevusuyla çakışırsa kimin geleceğini, görevinizi ve değişiklikleri nasıl bildireceğinizi belirleyin.</description>
+    </item>
     <item>
       <title>Ziyaret güncellemesi gönderilemezse</title>
       <link>https://pawstcard.ipe.rest/journal/tr/what-to-do-when-a-pet-sitting-update-fails-to-send/</link>
